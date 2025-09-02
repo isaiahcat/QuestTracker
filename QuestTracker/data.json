@@ -11171,6 +11171,30 @@
                                     ],
                                     "Area": "Phantom Village",
                                     "Level": 100
+                                },
+                                {
+                                    "Title": "Keeping the Old Ways Alive",
+                                    "Id": [
+                                        70916
+                                    ],
+                                    "Area": "Phantom Village",
+                                    "Level": 100
+                                },
+                                {
+                                    "Title": "Aether, Aether, Everywhere",
+                                    "Id": [
+                                        70917
+                                    ],
+                                    "Area": "Phantom Village",
+                                    "Level": 100
+                                },
+                                {
+                                    "Title": "\uE0BF Wrought by Hands Phantasmal",
+                                    "Id": [
+                                        70918
+                                    ],
+                                    "Area": "Phantom Village",
+                                    "Level": 100
                                 }
                             ]
                         }
@@ -11847,6 +11871,22 @@
                                     ],
                                     "Area": "Old Sharlayan",
                                     "Level": 10
+                                },
+                                {
+                                    "Title": "Go Forth, Brave Explorers",
+                                    "Id": [
+                                        70945
+                                    ],
+                                    "Area": "Sinus Ardorum",
+                                    "Level": 10
+                                },
+                                {
+                                    "Title": "The Brightest Star",
+                                    "Id": [
+                                        70946
+                                    ],
+                                    "Area": "Phaenna",
+                                    "Level": 10
                                 }
                             ]
                         },
@@ -11867,6 +11907,38 @@
                                         70860
                                     ],
                                     "Area": "Sinus Ardorum",
+                                    "Level": 10
+                                },
+                                {
+                                    "Title": "A Manager's Discernment",
+                                    "Id": [
+                                        70947
+                                    ],
+                                    "Area": "Phaenna",
+                                    "Level": 10
+                                },
+                                {
+                                    "Title": "Perspective Reflected",
+                                    "Id": [
+                                        70948
+                                    ],
+                                    "Area": "Phaenna",
+                                    "Level": 10
+                                },
+                                {
+                                    "Title": "Pilot Wanted",
+                                    "Id": [
+                                        70949
+                                    ],
+                                    "Area": "Phaenna",
+                                    "Level": 10
+                                },
+                                {
+                                    "Title": "A Manager's Delegation",
+                                    "Id": [
+                                        70950
+                                    ],
+                                    "Area": "Phaenna",
                                     "Level": 10
                                 }
                             ]
